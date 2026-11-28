@@ -1262,5 +1262,13 @@
     "date": "2026-11-28",
     "excerpt": "S&P Global Ratings placed Nvidia’s credit rating on watch for a possible downgrade, saying recent leadership upheaval exposed weaknesses in …",
     "body": "S&P Global Ratings placed Nvidia’s credit rating on watch for a possible downgrade, saying recent leadership upheaval exposed weaknesses in management and board oversight. The move adds pressure to the company behind much of the world’s AI-computing infrastructure, at a time when investors are closely scrutinizing AI-linked spending and governance. #NVIDIA #Semiconductors #AI"
+  },
+  {
+    "slug": "nvidia-reportedly-pauses-southeast-asia-chip-shipments",
+    "title": "NVIDIA Reportedly Pauses Southeast Asia Chip Shipments",
+    "topic": "NVIDIA, AI chips, export controls, Southeast Asia, data centers, semiconductors, supply chain",
+    "date": "2026-11-28",
+    "excerpt": "NVIDIA has told manufacturing partners to stop shipping servers containing its chips to Malaysia, Singapore, Thailand and Indonesia, accordi…",
+    "body": "NVIDIA has told manufacturing partners to stop shipping servers containing its chips to Malaysia, Singapore, Thailand and Indonesia, according to a Financial Times report cited by TechCrunch. The reported move follows a US rule restricting remote access to advanced chips. It underscores how export controls are reshaping AI-hardware supply chains across Southeast Asia. #NVIDIA #AIChips #ExportControls"
   }
 ]
