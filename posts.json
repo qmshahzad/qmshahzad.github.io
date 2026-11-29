@@ -1302,5 +1302,13 @@
     "date": "2026-11-29",
     "excerpt": "Japan’s largest power generator, JERA, has entered talks with Anthropic, Meta and other US technology companies to build data centres near p…",
     "body": "Japan’s largest power generator, JERA, has entered talks with Anthropic, Meta and other US technology companies to build data centres near power plants in the Tokyo area, Nikkei reported. The discussions reflect how AI companies are seeking reliable, large-scale electricity supplies as data-centre demand accelerates. Energy access is increasingly a competitive advantage in AI infrastructure. #Anthropic #Meta #DataCenters"
+  },
+  {
+    "slug": "upload2shell-flaw-exposes-major-web-platforms",
+    "title": "Upload2Shell Flaw Exposes Major Web Platforms",
+    "topic": "Upload2Shell, cybersecurity, vulnerability, file upload, Google, Zoom, web security, exploit",
+    "date": "2026-11-29",
+    "excerpt": "Cybersecurity researchers disclosed Upload2Shell, a vulnerability in document- and image-processing software used across the internet. Accor…",
+    "body": "Cybersecurity researchers disclosed Upload2Shell, a vulnerability in document- and image-processing software used across the internet. According to reporting, the flaw could allow attackers to compromise systems at Google, Zoom and potentially thousands of other companies simply by uploading a malicious file. The finding highlights the security risk created by common file-processing components. #Cybersecurity #Vulnerability #Upload2Shell"
   }
 ]
