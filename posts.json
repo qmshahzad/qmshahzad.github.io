@@ -1310,5 +1310,13 @@
     "date": "2026-11-29",
     "excerpt": "Cybersecurity researchers disclosed Upload2Shell, a vulnerability in document- and image-processing software used across the internet. Accor…",
     "body": "Cybersecurity researchers disclosed Upload2Shell, a vulnerability in document- and image-processing software used across the internet. According to reporting, the flaw could allow attackers to compromise systems at Google, Zoom and potentially thousands of other companies simply by uploading a malicious file. The finding highlights the security risk created by common file-processing components. #Cybersecurity #Vulnerability #Upload2Shell"
+  },
+  {
+    "slug": "apple-removes-minimax-ai-chatbot-from-app-store",
+    "title": "Apple Removes MiniMax AI Chatbot From App Store",
+    "topic": "Apple, App Store, MiniMax, Talkie, AI chatbot, child safety, content moderation, app removal",
+    "date": "2026-11-29",
+    "excerpt": "Apple removed MiniMax’s Talkie companion app from its App Stores worldwide over child-safety concerns, according to Reuters reporting. The r…",
+    "body": "Apple removed MiniMax’s Talkie companion app from its App Stores worldwide over child-safety concerns, according to Reuters reporting. The removal shows how app-store platforms are applying safety standards to AI chat products, particularly those that can generate or surface inappropriate content. For AI developers, it reinforces that content moderation and age-safety controls are now core launch requirements. #Apple #AppStore #AISafety"
   }
 ]
