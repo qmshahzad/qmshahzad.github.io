@@ -1342,5 +1342,13 @@
     "date": "2026-11-30",
     "excerpt": "A quick update could matter. Telegram is warning people who run older iOS versions about web-based attacks. The scale of attacks is its CEO'…",
     "body": "A quick update could matter. Telegram is warning people who run older iOS versions about web-based attacks. The scale of attacks is its CEO's claim, and no technical details came with it. Check Settings, then General, then Software Update. Reports citing Apple list iOS 27.2.1 and 26.7.3 for iPhone 11 and newer."
+  },
+  {
+    "slug": "openai-countersues-apple-over-trade-secrets-and-suppliers",
+    "title": "OpenAI Countersues Apple Over Trade Secrets and Suppliers",
+    "topic": "OpenAI, Apple, countersuit, trade secrets, AI hardware, suppliers, lawsuit",
+    "date": "2026-11-30",
+    "excerpt": "The AI hardware contest is now a two-way legal fight. OpenAI's counterclaims accuse Apple of taking confidential information and squeezing s…",
+    "body": "The AI hardware contest is now a two-way legal fight. OpenAI's counterclaims accuse Apple of taking confidential information and squeezing shared suppliers. Apple denies this and says its own July lawsuit is the real issue. No court finding on these new claims has been reported. Builders should watch how the case affects hiring and hardware supply."
   }
 ]
