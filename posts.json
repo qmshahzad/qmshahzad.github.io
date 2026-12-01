@@ -1366,5 +1366,13 @@
     "date": "2026-12-01",
     "excerpt": "AI is becoming a shopping referral channel worth watching. Adobe's US data shows AI-sourced retail traffic doubled on Black Friday and conve…",
     "body": "AI is becoming a shopping referral channel worth watching. Adobe's US data shows AI-sourced retail traffic doubled on Black Friday and converted far better than other traffic. Adobe's figure counts clicks from AI services, and the reported data does not show their share of all visits. Online sellers should keep product details clear, accurate and easy to read."
+  },
+  {
+    "slug": "microsoft-warns-hackers-are-using-artex-ai-agents",
+    "title": "Microsoft Warns Hackers Are Using ARTEX AI Agents",
+    "topic": "Microsoft Threat Intelligence, ARTEX, AI agents, cyberattacks, secrets, cloud security",
+    "date": "2026-12-01",
+    "excerpt": "Familiar attacks are getting faster. Microsoft says ARTEX coordinates AI agents that plan, test and report with limited human input. In one …",
+    "body": "Familiar attacks are getting faster. Microsoft says ARTEX coordinates AI agents that plan, test and report with limited human input. In one observed case, an agent went from searching GitHub for client secrets to taking Azure Key Vault data in five minutes. Developers should remove secrets from code, rotate leaked keys and restrict app permissions."
   }
 ]
