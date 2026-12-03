@@ -1374,5 +1374,13 @@
     "date": "2026-12-01",
     "excerpt": "Familiar attacks are getting faster. Microsoft says ARTEX coordinates AI agents that plan, test and report with limited human input. In one …",
     "body": "Familiar attacks are getting faster. Microsoft says ARTEX coordinates AI agents that plan, test and report with limited human input. In one observed case, an agent went from searching GitHub for client secrets to taking Azure Key Vault data in five minutes. Developers should remove secrets from code, rotate leaked keys and restrict app permissions."
+  },
+  {
+    "slug": "fcc-conditionally-clears-spacex-orbital-ai-data-centers",
+    "title": "FCC Conditionally Clears SpaceX Orbital AI Data Centers",
+    "topic": "SpaceX Starmind, FCC, orbital data centers, AI computing, satellites, space debris",
+    "date": "2026-12-03",
+    "excerpt": "AI's hunger for computing power is pushing plans into orbit. The FCC has cleared SpaceX's Starmind proposal with conditions, including deplo…",
+    "body": "AI's hunger for computing power is pushing plans into orbit. The FCC has cleared SpaceX's Starmind proposal with conditions, including deployment deadlines stretching into the 2030s. Orbital solar power is part of the pitch. Debris approval for higher orbits is outstanding, and the approved maximum does not guarantee that SpaceX will launch that many satellites."
   }
 ]
