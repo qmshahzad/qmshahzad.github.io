@@ -1414,5 +1414,13 @@
     "date": "2026-12-06",
     "excerpt": "NVIDIA is under Washington's microscope. CEO Jensen Huang testified on 3 Dec about AI chip export controls, while reports of DOJ subpoenas h…",
     "body": "NVIDIA is under Washington's microscope. CEO Jensen Huang testified on 3 Dec about AI chip export controls, while reports of DOJ subpoenas hit chip stocks. What it means for the chip supply chain."
+  },
+  {
+    "slug": "amazon-launches-ergo-its-first-open-weight-frontier-model",
+    "title": "Amazon Launches Ergo, Its First Open-Weight Frontier Model",
+    "topic": "Amazon Ergo, AWS re:Invent 2026, open-weight model, Trainium3SR, Amazon Bedrock, agentic coding, AI model, cloud computing",
+    "date": "2026-12-06",
+    "excerpt": "Amazon enters the open-weight race. Ergo, a 1.1T-parameter model for agentic coding, launched at AWS re:Invent alongside the Trainium3SR chi…",
+    "body": "Amazon enters the open-weight race. Ergo, a 1.1T-parameter model for agentic coding, launched at AWS re:Invent alongside the Trainium3SR chip. Benchmarks are AWS's own, so independent tests will matter."
   }
 ]
