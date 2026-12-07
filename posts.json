@@ -1446,5 +1446,13 @@
     "date": "2026-12-07",
     "excerpt": "OpenAI's always-on Dots agents are moving down-market. Plus users are getting access, reported as a limited test, and Business Standard is c…",
     "body": "OpenAI's always-on Dots agents are moving down-market. Plus users are getting access, reported as a limited test, and Business Standard is covered. Rollout details vary, so check your account."
+  },
+  {
+    "slug": "claude-mythos-52-reaches-us-government-cyber-defenders",
+    "title": "Claude Mythos 5.2 Reaches U.S. Government Cyber Defenders",
+    "topic": "Claude Mythos 5.2, Anthropic, AWS GovCloud, Amazon Bedrock, Cyber Verification Program, cyber defense, ITAR, vulnerability discovery",
+    "date": "2026-12-07",
+    "excerpt": "AI for cyber defense goes government-grade. Claude Mythos 5.2 is now in AWS GovCloud for verified U.S. public-sector teams, with access gate…",
+    "body": "AI for cyber defense goes government-grade. Claude Mythos 5.2 is now in AWS GovCloud for verified U.S. public-sector teams, with access gated by Anthropic's Cyber Verification Program."
   }
 ]
