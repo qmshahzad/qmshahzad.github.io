@@ -1454,5 +1454,13 @@
     "date": "2026-12-07",
     "excerpt": "AI for cyber defense goes government-grade. Claude Mythos 5.2 is now in AWS GovCloud for verified U.S. public-sector teams, with access gate…",
     "body": "AI for cyber defense goes government-grade. Claude Mythos 5.2 is now in AWS GovCloud for verified U.S. public-sector teams, with access gated by Anthropic's Cyber Verification Program."
+  },
+  {
+    "slug": "waymo-taps-amd-chips-to-power-its-robotaxis",
+    "title": "Waymo Taps AMD Chips to Power Its Robotaxis",
+    "topic": "Waymo, AMD, robotaxi, autonomous driving, embedded processors, x86, Waymo Driver, physical AI",
+    "date": "2026-12-07",
+    "excerpt": "Robotaxi brains, powered by AMD. Waymo signed a multiyear deal for AMD embedded x86 processors in its driving platform. No terms disclosed, …",
+    "body": "Robotaxi brains, powered by AMD. Waymo signed a multiyear deal for AMD embedded x86 processors in its driving platform. No terms disclosed, and AMD joins other suppliers."
   }
 ]
