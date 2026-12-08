@@ -1462,5 +1462,13 @@
     "date": "2026-12-07",
     "excerpt": "Robotaxi brains, powered by AMD. Waymo signed a multiyear deal for AMD embedded x86 processors in its driving platform. No terms disclosed, …",
     "body": "Robotaxi brains, powered by AMD. Waymo signed a multiyear deal for AMD embedded x86 processors in its driving platform. No terms disclosed, and AMD joins other suppliers."
+  },
+  {
+    "slug": "nvidia-and-cerebras-team-up-to-speed-up-ai-agents",
+    "title": "NVIDIA and Cerebras Team Up to Speed Up AI Agents",
+    "topic": "NVIDIA, Cerebras, agentic inference, GB300 NVL72, CS-3, NVIDIA Dynamo, disaggregated inference, AI chips",
+    "date": "2026-12-08",
+    "excerpt": "Rivals become partners. NVIDIA and Cerebras will split agent inference: GB300 racks for prompts, Cerebras CS-3 for fast token generation, co…",
+    "body": "Rivals become partners. NVIDIA and Cerebras will split agent inference: GB300 racks for prompts, Cerebras CS-3 for fast token generation, coordinated by Dynamo. Cloud access expected by end of 2026."
   }
 ]
