@@ -1550,5 +1550,13 @@
     "date": "2026-12-14",
     "excerpt": "Samsung’s AI RAN is powering physical AI robots in Korean industrial sites.",
     "body": "Samsung’s AI RAN is powering physical AI robots in Korean industrial sites."
+  },
+  {
+    "slug": "ai-giants-launch-agent-interoperability-effort",
+    "title": "AI Giants Launch Agent Interoperability Effort",
+    "topic": "OpenAI, Nvidia, Microsoft, Notion, AI agents, interoperability, MCP, standards",
+    "date": "2026-12-14",
+    "excerpt": "OpenAI, Nvidia, Microsoft and Notion push for portable context across AI agents.",
+    "body": "OpenAI, Nvidia, Microsoft and Notion push for portable context across AI agents."
   }
 ]
