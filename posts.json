@@ -1606,5 +1606,13 @@
     "date": "2026-12-16",
     "excerpt": "Google released Nano Banana 3, an image generation and editing model that can output PNGs with true transparent backgrounds and split a flat…",
     "body": "Google released Nano Banana 3, an image generation and editing model that can output PNGs with true transparent backgrounds and split a flat image into editable layers. Google says it also supports mask-based editing and 8K output. The model rolls out across the Gemini ecosystem, including Google Flow, with developer access through the Gemini API and Google Cloud, giving designers and developers more control. #Google #Gemini #NanoBanana3"
+  },
+  {
+    "slug": "microsoft-openai-nvidia-and-notion-launch-interoperable-context-group",
+    "title": "Microsoft, OpenAI, NVIDIA and Notion Launch Interoperable Context Group",
+    "topic": "Interoperable Context, AI agents, MCP, AGENTS.md, Notion, Microsoft, OpenAI, NVIDIA, agent standards",
+    "date": "2026-12-16",
+    "excerpt": "Microsoft, OpenAI, NVIDIA and Notion announced an 'Interoperable Context' working group on December 7, saying customers should own their dat…",
+    "body": "Microsoft, OpenAI, NVIDIA and Notion announced an 'Interoperable Context' working group on December 7, saying customers should own their data and use it across AI tools. The letter builds on MCP, AGENTS.md, Agent Skills and Agent Plugins. It names no specification or timeline, and keeps conversation histories and memories private to each platform. Anthropic and Google are not named participants. #AIAgents #MCP #Interoperability"
   }
 ]
