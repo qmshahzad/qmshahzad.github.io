@@ -1582,5 +1582,13 @@
     "date": "2026-12-15",
     "excerpt": "The US Justice Department unsealed an indictment in Manhattan accusing Chinese businessman Shuwei Shao of working with Singapore cloud firm …",
     "body": "The US Justice Department unsealed an indictment in Manhattan accusing Chinese businessman Shuwei Shao of working with Singapore cloud firm Megaspeed to divert servers containing Nvidia technology to China. Prosecutors link the scheme to more than $2.5 billion of Super Micro servers. Megaspeed was not charged and says its business is lawful, while Nvidia says it is cooperating. The case raises scrutiny of AI chip export controls. #Nvidia #ExportControls #AIChips"
+  },
+  {
+    "slug": "microsoft-calls-for-mandatory-government-testing-of-frontier-ai-models",
+    "title": "Microsoft Calls for Mandatory Government Testing of Frontier AI Models",
+    "topic": "Microsoft, Brad Smith, AI safety, neuralese, AI regulation, frontier models, AI agents, know your customer cloud",
+    "date": "2026-12-16",
+    "excerpt": "Microsoft President Brad Smith published a blog post and 65-page white paper titled 'AI Safety Can't Wait', proposing a five-point plan. It …",
+    "body": "Microsoft President Brad Smith published a blog post and 65-page white paper titled 'AI Safety Can't Wait', proposing a five-point plan. It includes legal limits on the most dangerous AI capabilities, government evaluations of frontier models, know-your-customer checks by cloud providers, incident response and international cooperation. Smith says AI agents are beginning to communicate in a language humans cannot understand, called neuralese. #Microsoft #AISafety #AIRegulation"
   }
 ]
