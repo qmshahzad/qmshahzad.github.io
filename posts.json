@@ -1590,5 +1590,13 @@
     "date": "2026-12-16",
     "excerpt": "Microsoft President Brad Smith published a blog post and 65-page white paper titled 'AI Safety Can't Wait', proposing a five-point plan. It …",
     "body": "Microsoft President Brad Smith published a blog post and 65-page white paper titled 'AI Safety Can't Wait', proposing a five-point plan. It includes legal limits on the most dangerous AI capabilities, government evaluations of frontier models, know-your-customer checks by cloud providers, incident response and international cooperation. Smith says AI agents are beginning to communicate in a language humans cannot understand, called neuralese. #Microsoft #AISafety #AIRegulation"
+  },
+  {
+    "slug": "anthropic-bars-claude-from-research-aimed-at-breaking-encryption",
+    "title": "Anthropic Bars Claude From Research Aimed at Breaking Encryption",
+    "topic": "Anthropic, Claude, cryptography, encryption, post-quantum, NSA warning, AI safeguards, usage policy",
+    "date": "2026-12-16",
+    "excerpt": "Anthropic updated its usage policy on Tuesday to prohibit using Claude for research that seeks new ways to break widely used cryptography, i…",
+    "body": "Anthropic updated its usage policy on Tuesday to prohibit using Claude for research that seeks new ways to break widely used cryptography, including today's standards and post-quantum replacements. The move follows a joint Anthropic-OpenAI statement that each separately found weaknesses in internet cryptography, and an NSA warning on December 2. Anthropic says the rule will affect a tiny fraction of chats. #Anthropic #Cybersecurity #Cryptography"
   }
 ]
