@@ -1686,5 +1686,13 @@
     "date": "2026-12-25",
     "excerpt": "SpaceX has completed the first full recovery of an orbital rocket, according to Reuters, after its Starship spacecraft landed in Texas on 22…",
     "body": "SpaceX has completed the first full recovery of an orbital rocket, according to Reuters, after its Starship spacecraft landed in Texas on 22 December, a day after the Super Heavy booster made an identical touchdown. The milestone: CNN describes the mission as the first full recovery of an orbital launch vehicle in history, returning both the booster and the spacecraft to dry land. Space.com calls it the 'holy grail of rocketry', a phrase Elon Musk used in 2012. The mission is described as Starship Flight 16. Why it matters: Full reusability is the central engineering goal behind cutting launch costs. Reuters says the result advances Musk's drive to reduce the cost of space launches with fully reusable spacecraft. What to watch: Turnaround time, refurbishment cost and how soon a recovered vehicle can fly again will decide whether the economics hold. #SpaceX #Starship #SpaceTech #ReusableRockets #Engineering"
+  },
+  {
+    "slug": "openai-releases-gpt-62-cyber-to-vetted-security-teams",
+    "title": "OpenAI Releases GPT-6.2 Cyber to Vetted Security Teams",
+    "topic": "GPT-6.2 Cyber, OpenAI Daybreak, AI cybersecurity, vulnerability discovery, red teaming, Codex, trusted access",
+    "date": "2026-12-26",
+    "excerpt": "OpenAI introduced GPT-6.2 Cyber on 21 December, describing it as its strongest model for finding exploits, patching associated bugs and red-…",
+    "body": "OpenAI introduced GPT-6.2 Cyber on 21 December, describing it as its strongest model for finding exploits, patching associated bugs and red-teaming the robustness of its own patches. Access model: The system card says GPT-6.2 Cyber is a cyber-specialized variant of GPT-6.2 Astra for authorized security work, including vulnerability discovery, exploit development and web pentesting. It is available through the OpenAI API and Codex to a limited group of vetted Daybreak Red members, who must verify account information, have their use cases reviewed and use strong authentication and organizational security controls. What is next: OpenAI says it is introducing private preview programs in which participating organizations work with OpenAI cybersecurity researchers. Why it matters: Dual-use security capabilities are being gated by identity and vetting rather than released openly. Defenders gain powerful tooling, while debate continues over how to prevent misuse. #OpenAI #GPT6 #Cybersecurity #RedTeam #AISecurity"
   }
 ]
